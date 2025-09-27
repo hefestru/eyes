@@ -1,0 +1,13 @@
+# OCR y Visión por Computadora
+opencv-python==4.8.1.78
+pillow==10.0.1
+numpy<2
+matplotlib==3.7.2
+
+# YOLO y Detección de Objetos
+ultralytics>=8.1.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# DepthAI Luxonis OAK-D Pro for depth estimation
+depthai==3.0.0
